@@ -1,0 +1,57 @@
+{
+  "name": "auth-crud",
+  "version": "1.0.0",
+  "description": "Handles Auth and CRUD",
+  "homepage": "https://github.com/prolecats/auth-crud#readme",
+  "bugs": {
+    "url": "https://github.com/prolecats/auth-crud/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prolecats/auth-crud.git"
+  },
+  "license": "ISC",
+  "author": "Elias Carlston",
+  "type": "module",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "prepare": "nuxt prepare",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "serve": "nuxt preview",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-vue-next": "^0.525.0",
+    "nuxt": "^4.7.1",
+    "nuxt-auth-utils": "^0.6.2",
+    "radix-vue": "^1.9.17",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxt/test-utils": "^4.4.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vue/test-utils": "^2.4.6",
+    "happy-dom": "^21.0.4",
+    "playwright-core": "^1.52.0",
+    "shadcn-nuxt": "^2.9.0",
+    "tailwindcss": "^4.3.5",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "tar": "^8.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true,
+    "vue-demi@0.14.10": true
+  }
+}

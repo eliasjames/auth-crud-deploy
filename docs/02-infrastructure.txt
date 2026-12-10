@@ -1,0 +1,13 @@
+# Task
+Implement "Serve a home page" (and its sub-tasks) as described in 01-overview.
+
+- Install Nuxt version 4.
+- Install shadcn-nuxt.
+- Install a linter & a test framework
+- Add npm commands for build, lint, test, serve, and dev
+
+- Serve a home page
+-- use generic copy for elements - for example, the logo element can say 'logo'
+
+- Write tests.
+- Verify tests, lint and build all pass.

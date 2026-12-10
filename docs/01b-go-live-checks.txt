@@ -1,0 +1,8 @@
+CI/CD
+- Test hooks
+- Branch protection
+- Auto code review
+Security
+- Static analysis - Semgrep
+- Bug bounty
+- NPM version policy
