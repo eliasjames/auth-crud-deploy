@@ -24,14 +24,21 @@
     "serve": "nuxt preview",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "test": "vitest run"
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:seed": "node --env-file=.env --experimental-strip-types server/db/seed.ts",
+    "db:local": "drizzle-kit studio",
+    "start": "npm run db:migrate && node .output/server/index.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "drizzle-orm": "0.45.4",
     "lucide-vue-next": "^0.525.0",
     "nuxt": "^4.7.1",
     "nuxt-auth-utils": "^0.6.2",
+    "postgres": "4.3.0",
     "radix-vue": "^1.9.17",
     "tailwind-merge": "^2.6.0"
   },
@@ -40,6 +47,7 @@
     "@nuxt/test-utils": "^4.4.0",
     "@tailwindcss/vite": "^4.3.5",
     "@vue/test-utils": "^2.4.6",
+    "drizzle-kit": "0.31.11",
     "happy-dom": "^21.0.4",
     "playwright-core": "^1.52.0",
     "shadcn-nuxt": "^2.9.0",

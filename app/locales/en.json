@@ -25,7 +25,12 @@
       "title": "About"
     },
     "blog": {
-      "title": "Blog"
+      "title": "Blog",
+      "empty": "No posts yet.",
+      "readMore": "Read more",
+      "notFound": "Post not found.",
+      "category": "Category",
+      "published": "Published"
     },
     "contact": {
       "title": "Contact"

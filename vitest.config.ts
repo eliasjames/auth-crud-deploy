@@ -1,5 +1,8 @@
 import { defineConfig } from 'vitest/config'
 import { defineVitestConfig } from '@nuxt/test-utils/config'
+import { loadEnv } from 'vite'
+
+const env = loadEnv('development', process.cwd(), '')
 
 export default defineConfig({
   test: {
@@ -16,6 +19,7 @@ export default defineConfig({
           name: 'e2e',
           environment: 'node',
           include: ['tests/e2e/**/*.test.ts'],
+          env,
         },
       },
     ],
