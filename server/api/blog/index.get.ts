@@ -1,9 +1,10 @@
 import { db } from '../../db/index'
 import { posts, categories } from '../../db/schema'
-import { lte } from 'drizzle-orm'
-import { eq } from 'drizzle-orm'
+import { and, eq, lte } from 'drizzle-orm'
 
-export default defineEventHandler(async () => {
+export default defineEventHandler(async (event) => {
+  const sub = event.context.subdomain
+
   const rows = await db
     .select({
       slug: posts.slug,
@@ -13,7 +14,7 @@ export default defineEventHandler(async () => {
     })
     .from(posts)
     .innerJoin(categories, eq(posts.categoryId, categories.id))
-    .where(lte(posts.publishedAt, new Date()))
+    .where(and(lte(posts.publishedAt, new Date()), eq(posts.subdomainId, sub.id)))
     .orderBy(posts.publishedAt)
 
   return rows

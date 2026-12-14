@@ -26,5 +26,5 @@
 </template>
 
 <script setup lang="ts">
-const { data: posts } = await useFetch('/api/blog')
+const { data: posts } = await useFetch('/api/blog', useSubdomainFetchOpts())
 </script>

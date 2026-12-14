@@ -1,4 +1,10 @@
 <script setup lang="ts">
+const { data: sub } = await useSubdomain()
+useHead({
+  style: computed(() =>
+    sub.value?.cssVars ? [{ children: `:root { ${sub.value.cssVars} }` }] : []
+  ),
+})
 </script>
 
 <template>

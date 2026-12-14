@@ -15,6 +15,13 @@
       "when": 1797008399868,
       "tag": "0001_classy_gabe_jones",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797271194932,
+      "tag": "0002_simple_nekra",
+      "breakpoints": true
     }
   ]
 }

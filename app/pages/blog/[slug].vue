@@ -17,7 +17,7 @@
 
 <script setup lang="ts">
 const route = useRoute()
-const { data: post, error } = await useFetch(`/api/blog/${route.params.slug}`)
+const { data: post, error } = await useFetch(`/api/blog/${route.params.slug}`, useSubdomainFetchOpts())
 if (error.value?.statusCode === 404) {
   throw createError({ statusCode: 404, message: 'Post not found' })
 }
