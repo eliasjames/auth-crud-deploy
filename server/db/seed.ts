@@ -18,12 +18,12 @@ const [alpha, beta] = await db
     {
       slug: 'alpha',
       name: 'Alpha Blog',
-      cssVars: '--primary: oklch(0.55 0.22 25); --primary-foreground: oklch(0.98 0 0);',
+      cssVars: '--primary: oklch(0.55 0.22 25); --primary-foreground: oklch(0.98 0 0); --foreground: oklch(0.55 0.22 25);',
     },
     {
       slug: 'beta',
       name: 'Beta Blog',
-      cssVars: '--primary: oklch(0.55 0.22 250); --primary-foreground: oklch(0.98 0 0);',
+      cssVars: '--primary: oklch(0.55 0.22 250); --primary-foreground: oklch(0.98 0 0); --foreground: oklch(0.55 0.22 250);',
     },
   ])
   .returning()
