@@ -1,4 +1,4 @@
-import { pgTable, serial, text, timestamp, integer } from 'drizzle-orm/pg-core'
+import { pgTable, serial, text, timestamp, integer, boolean } from 'drizzle-orm/pg-core'
 import { relations } from 'drizzle-orm'
 
 export const subdomains = pgTable('subdomains', {
@@ -6,6 +6,7 @@ export const subdomains = pgTable('subdomains', {
   slug: text('slug').notNull().unique(),
   name: text('name').notNull(),
   cssVars: text('css_vars'),
+  isPrimary: boolean('is_primary').notNull().default(false),
 })
 
 export const categories = pgTable('categories', {
